@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">花音播放器</string>
+    <string name="import_music">导入歌曲</string>
+    <string name="import_lyric">导入歌词</string>
+    <string name="import_cover">导入封面</string>
+    <string name="sort_by_artist">按歌手排序</string>
+    <string name="sort_by_time">按时间排序</string>
+    <string name="no_songs">暂无歌曲，请点击「导入歌曲」添加</string>
+    <string name="no_lyric">暂无歌词</string>
+    <string name="select_cover_image">选择封面图片</string>
+    <string name="select_song_for_cover">选择关联的歌曲</string>
+    <string name="cover_associated">封面关联成功</string>
+</resources>
+

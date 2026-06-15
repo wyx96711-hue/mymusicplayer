@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MusicPlayer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFE8A0B4</item>
+        <item name="colorPrimaryVariant">#FFD4819B</item>
+        <item name="colorOnPrimary">@color/sakura_text_primary</item>
+        <item name="colorSecondary">#FFE8A0B4</item>
+        <item name="colorSecondaryVariant">#FFD4819B</item>
+        <item name="colorOnSecondary">@color/sakura_text_primary</item>
+        <item name="android:colorBackground">#FFFFF5F6</item>
+        <item name="android:textColorPrimary">@color/sakura_text_primary</item>
+        <item name="android:textColorSecondary">@color/sakura_text_secondary</item>
+        <item name="android:statusBarColor">#FFFFF0F2</item>
+        <item name="android:navigationBarColor">#FFFFF5F6</item>
+        <item name="android:windowBackground">#FFFFF5F6</item>
+    </style>
+</resources>

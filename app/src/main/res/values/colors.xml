@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 樱花风主色 -->
+    <color name="sakura_primary">#FFE8A0B4</color>
+    <color name="sakura_primary_dark">#FFD4819B</color>
+    <color name="sakura_bg">#FFFFF5F6</color>
+    <color name="sakura_card">#FFFFF0F2</color>
+    <color name="sakura_text_primary">#FF4A3037</color>
+    <color name="sakura_text_secondary">#FF8B7078</color>
+    <color name="sakura_accent">#FFE8B4C0</color>
+    <color name="sakura_divider">#FFF0DEE2</color>
+    <color name="play_green">#FFD4819B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent_white">#AAFFFFFF</color>
+</resources>
